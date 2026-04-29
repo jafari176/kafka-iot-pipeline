@@ -15,6 +15,7 @@ A real-time IoT data pipeline that streams live distance measurements from an **
 ## 🏗️ System Architecture
 
 ```
+System-Diagram.png
 [HC-SR04 Sensor]
       ↓  (echo/trig pulses)
 [Arduino Uno - COM10]
